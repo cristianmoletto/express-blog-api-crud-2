@@ -1,0 +1,16 @@
+{
+  "name": "express-blog-api-crud-2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "cristian",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
